@@ -1,6 +1,6 @@
 ## Ce projet est un outil permettant de gérer et surveiller un parc de serveurs informatiques.
 
-Version 0.1 — Premier jet
+Version 0.1.0 — Premier jet
 Maintenant
 
 - Modélisation des serveurs.
