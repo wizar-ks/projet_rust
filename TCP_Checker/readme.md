@@ -5,8 +5,8 @@
 
 ## Information technique
 
--Le TCP Checker à un delai de 5 secondes pour chercher un port ouvert
--En cas d'erreur des informations seront transmis
+- Le TCP Checker à un delai de 5 secondes pour chercher un port ouvert
+- En cas d'erreur des informations seront transmis
 
 ## utilisation :
 
