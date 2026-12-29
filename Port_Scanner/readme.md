@@ -46,7 +46,3 @@ Les connexions TCP sont testées avec un délai d'attente défini.
 Cet outil a été développé à des fins pédagogiques et pour des tests en environnement contrôlé.
 
 Utilisez-le uniquement sur des systèmes vous appartenant ou pour lesquels vous disposez d'une autorisation explicite.
-
-## Auteur
-
-Projet personnel d'apprentissage de Rust et de la cybersécurité.
