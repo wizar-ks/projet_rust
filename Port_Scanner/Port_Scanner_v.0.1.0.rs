@@ -47,7 +47,7 @@ fn main() -> Result<() , Box<dyn Error>>{
         }
     }
 
-    if vecteur_socket.len() < 3
+    if vecteur_socket.len() == 2
     {
         plage_port = 65535;
     }
