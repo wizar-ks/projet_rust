@@ -10,7 +10,6 @@ Un scanner de ports TCP développé en **Rust** dans le cadre d'un projet person
 - Vérification de la validité des numéros de ports.
 - Test de connexion TCP.
 - Affichage des ports détectés comme ouverts.
-- Gestion des erreurs avec `Result` et `match`.
 
 ## Utilisation
 
